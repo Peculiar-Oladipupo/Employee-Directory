@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f7f3ed">
+    <title>Our People | Team Directory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page-shell">
+        <header class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow"><span aria-hidden="true">♥</span> THE PEOPLE BEHIND THE WORK</p>
+                <h1>Good work starts with <em>good people.</em></h1>
+                <p class="hero-description">A little space to celebrate the people who make our team what it is.</p>
+            </div>
+            <div class="hero-stamp" aria-hidden="true">
+                <span>made</span>
+                <strong>with<br>heart</strong>
+                <span>every day</span>
+            </div>
+        </header>
+
+        <section class="directory-card" aria-labelledby="directory-title">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow section-eyebrow">YOUR TEAM, AT A GLANCE</p>
+                    <h2 id="directory-title">People directory</h2>
+                </div>
+                <p class="section-note">Every person makes a difference.</p>
+            </div>
+
+            <div class="toolbar">
+                <label class="search-field">
+                    <span>First name</span>
+                    <input type="text" id="firstName" placeholder="e.g. Lola" autocomplete="given-name">
+                </label>
+                <label class="search-field">
+                    <span>Last name</span>
+                    <input type="text" id="lastName" placeholder="e.g. Ade" autocomplete="family-name">
+                </label>
+                <div class="button-group" aria-label="Directory actions">
+                    <button type="button" class="button button-primary" id="filterNames">Find people</button>
+                    <button type="button" class="button button-secondary" id="sortByAge">Sort by age</button>
+                    <button type="button" class="button button-secondary" id="sortBySalary">Sort by salary</button>
+                    <button type="button" class="button button-quiet" id="clearInputs">Clear</button>
+                </div>
+            </div>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">No.</th>
+                            <th scope="col">First name</th>
+                            <th scope="col">Last name</th>
+                            <th scope="col">Email</th>
+                            <th scope="col">Age</th>
+                            <th scope="col">Salary</th>
+                        </tr>
+                    </thead>
+                    <tbody id="display"></tbody>
+                </table>
+            </div>
+
+            <div class="summary" aria-live="polite">
+                <span class="summary-heart" aria-hidden="true">♥</span>
+                <span class="summary-label">Total salary for the people shown</span>
+                <span id="resultMessage"></span>
+            </div>
+        </section>
+
+        <footer class="page-footer">
+            <span aria-hidden="true">♥</span> A team is only as good as the care we give one another.
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
